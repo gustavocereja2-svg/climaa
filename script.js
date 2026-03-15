@@ -41,9 +41,9 @@ link = "https://shopee.com.br/search?keyword=blusa"
 
 else if(temperatura <= 29){
 
-roupa = "Clima agradável! Use uma camisa"
+roupa = "Clima agradável! Use uma camiseta"
 imagem = "./img/camisa.png"
-link = "https://shopee.com.br/search?keyword=camisa"
+link = "https://shopee.com.br/search?keyword=camiseta"
 
 }
 
